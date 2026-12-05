@@ -1,5 +1,5 @@
 {
   "v": 1,
   "notices": [],
-  "ads": { "summonTen": 0.6, "summonSingle": 0.3, "maxStreak": 2 }
+  "ads": { "summonTen": 0.6, "summonSingle": 0.3, "maxStreak": 2, "sideStory": 0.6 }
 }
