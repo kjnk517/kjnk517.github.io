@@ -2,6 +2,30 @@
   "v": 1,
   "notices": [
     {
+      "id": "gift-20261220-8279WS-a6a8",
+      "to": [
+        "8279WS"
+      ],
+      "from": "2026-12-20T22:28:43+09:00",
+      "until": "2027-01-19T22:28:43+09:00",
+      "minVersion": "1.2.1",
+      "title": {
+        "ja": "お詫びのお届け物です",
+        "en": "A little something from the staff",
+        "zhHans": "店员送来的补偿",
+        "zhHant": "店員送來的補償",
+        "ko": "점원이 보내는 사과의 선물"
+      },
+      "body": {
+        "ja": "お問い合わせありがとうございました。ご不便をおかけしたお詫びに、お届け物を用意しました。これからも遊びに来てくださいね！",
+        "en": "Thank you for getting in touch. We're sorry for the trouble, so we've prepared a little something for you. Please keep coming back!",
+        "zhHans": "感谢你的联系。给你添麻烦了，这是一点补偿。以后也请常来玩哦！",
+        "zhHant": "感謝你的聯絡。給你添麻煩了，這是一點補償。之後也請常來玩喔！",
+        "ko": "문의해 주셔서 감사해요. 불편을 드려 죄송해서 작은 선물을 준비했어요. 앞으로도 놀러 와 주세요!"
+      },
+      "coins": 1500
+    },
+    {
       "id": "2026-12-19-lostprize",
       "from": "2026-12-19T11:04:50+09:00",
       "until": "2026-12-31T23:59:59+09:00",
