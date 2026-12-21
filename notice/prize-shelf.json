@@ -37,11 +37,11 @@
         "ko": "오류에 대한 사과"
       },
       "body": {
-        "ja": "いつも遊びに来てくださって、ありがとうございます。\n\n景品が取れた直後にアプリが閉じてしまうと、まれに景品が届かないことがあると分かりました。いま直した版を用意しています。\n\nご迷惑をおかけしたお詫びに、1,000 コインをお渡しします。",
-        "en": "Thank you for always stopping by.\n\nWe found that if the app closes right after you win, the prize sometimes doesn't reach you. We're working on a version that fixes this.\n\nWe're sorry for the trouble. Please accept 1,000 coins.",
-        "zhHans": "感谢你一直来玩。\n\n我们发现，刚抓到奖品时如果 App 突然关闭，奖品偶尔会没有送到你手上。修复后的版本正在准备中。\n\n给你添麻烦了，作为补偿，送上 1,000 枚硬币。",
-        "zhHant": "感謝你一直來玩。\n\n我們發現，剛夾到獎品時如果 App 突然關閉，獎品偶爾會沒有送到你手上。修復後的版本正在準備中。\n\n給你添麻煩了，作為補償，送上 1,000 枚硬幣。",
-        "ko": "항상 놀러 와 주셔서 감사해요.\n\n경품을 뽑은 직후에 앱이 닫히면, 드물게 경품이 전달되지 않는 경우가 있다는 걸 알게 됐어요. 지금 고친 버전을 준비하고 있어요.\n\n불편을 드려 죄송한 마음으로 1,000 코인을 드릴게요."
+        "ja": "いつも遊びに来てくださって、ありがとうございます。\n\n景品が取れた直後にアプリが閉じてしまうと、まれに景品が届かないことがありました。直した版（1.2.3）を App Store で公開しています。\n\nご迷惑をおかけしたお詫びに、1,000 コインをお渡しします。",
+        "en": "Thank you for always stopping by.\n\nWe found that if the app closes right after you win, the prize sometimes didn't reach you. The version that fixes this (1.2.3) is now on the App Store.\n\nWe're sorry for the trouble. Please accept 1,000 coins.",
+        "zhHans": "感谢你一直来玩。\n\n我们发现，刚抓到奖品时如果 App 突然关闭，奖品偶尔会没有送到你手上。修复后的版本（1.2.3）已在 App Store 上架。\n\n给你添麻烦了，作为补偿，送上 1,000 枚硬币。",
+        "zhHant": "感謝你一直來玩。\n\n我們發現，剛夾到獎品時如果 App 突然關閉，獎品偶爾會沒有送到你手上。修復後的版本（1.2.3）已在 App Store 上架。\n\n給你添麻煩了，作為補償，送上 1,000 枚硬幣。",
+        "ko": "항상 놀러 와 주셔서 감사해요.\n\n경품을 뽑은 직후에 앱이 닫히면, 드물게 경품이 전달되지 않는 경우가 있었어요. 고친 버전(1.2.3)을 App Store에 공개했어요.\n\n불편을 드려 죄송한 마음으로 1,000 코인을 드릴게요."
       },
       "coins": 1000
     }
