@@ -20,7 +20,7 @@
 </head>
 <body>
 <h1>第七次発掘調査団</h1>
-<p>第七次発掘調査団は、文明が滅んだあとの瓦礫から出土した端末を復元する iPhone 向けのゲームです。端末に電力を与えると、とうにサービスを終えたゲームの記録の断片が返ってきます。同じ個体の断片が集まるほど、壊れた図像が直り、二人の会話の記録が読めるようになります。</p>
+<p>第七次発掘調査団は、文明が滅んだあとの瓦礫から出土した端末を復元する iPhone 向けのゲームです。端末に電力を与えると、とうにサービスを終えたゲームの記録の断片が返ってきます。出土した個体はその場で元の図像に戻り、組の二人がそろうと、二人の会話の記録が一段ずつ読めるようになります。</p>
 
 <h2 id="support">よくある質問</h2>
 <dl>
@@ -59,7 +59,7 @@
 <p>復元の記録・読了の記録・拾った物・飾りの並びなど、遊んだ記録はこの端末の中に残る。iCloud を使っている場合は、その控えを遊ぶ人自身の iCloud にも置き、入れ直したときや同じ Apple のアカウントの別の iPhone で引き継げるようにする。控えは Apple のサーバーに置かれ、本調査団は見ることができない。通知も端末の中で時刻を決めて組む。本機を端末から消すと端末の中の記録は消えるが、iCloud の控えは残る。作業記録の破棄を行うと、その端末の控えも消える。</p>
 
 <h2>本機が外へ送るもの</h2>
-<p>本機は自前の置き場（サーバー）を持たず、遊んだ記録を本調査団へ送らない（iCloud の控えは、遊ぶ人自身の iCloud に置かれる）。外へ出るのは、広告を出すために広告の配信の仕組み（Google の AdMob）が求めるもの（端末の種類・おおよその地域・広告を見たか押したかの記録など）と、後援を買うときに App Store が扱う購入の手続きだけである。後援を受けている端末では、広告の仕組みを呼ばない。</p>
+<p>本機は自前の置き場（サーバー）を持たず、遊んだ記録を本調査団へ送らない（iCloud の控えは、遊ぶ人自身の iCloud に置かれる）。外へ出るのは、広告を出すために広告の配信の仕組み（Google の AdMob。Google の仲介で Meta と LINEヤフーの広告も入札する）が求めるもの（端末の種類・おおよその地域・広告を見たか押したかの記録など）と、後援を買うときに App Store が扱う購入の手続きだけである。このほか、全画面の広告を出す割合を記した小さなファイルを、本調査団のサイト（hokuhokusan.com）から読む。読むだけで、遊んだ記録や端末の識別子は送らない。後援を受けている端末では、広告の仕組みを呼ばない。</p>
 
 <h2>広告識別子について</h2>
 <p>広告の配信の仕組み（Google の AdMob）は、許可を得た場合に限り、端末の広告識別子を広告を選ぶのに使う。許可は、最初に起動したときに端末の確認で訊く。許可しなかった場合も、広告の数は変わらず、本機のすべての記録を読むことができる。許可は端末の設定でいつでも変えられる。</p>
@@ -78,6 +78,7 @@
 
 <h2>広告について（補足）</h2>
 <p>本アプリは、Google LLC の広告配信サービス Google AdMob を使って、画面の下の帯（バナー）、全画面の広告、発電機などで見るかどうかを選べる動画の広告（リワード広告）を表示します。広告の配信と効果の測定のため、Google および同社のパートナーが、広告識別子（IDFA。トラッキングを許可した場合だけ）、IP アドレスとそこから推定されるおおよその地域、端末の機種や OS の版、広告の表示やタップの記録、アプリの動作の記録（不具合や性能の情報）などを取得し、利用することがあります。これらは Google が直接受け取るもので、開発者は受け取りません。</p>
+<p>Google のメディエーション（広告の仲介）を通じて、Meta Platforms の Meta Audience Network と、LINEヤフーの FiveAd の広告も入札します。これらの事業者も、広告の配信のために上と同じ種類の情報を取得することがあります。</p>
 <p>詳しくは、<a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>と、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使うサイトやアプリでの Google によるデータの使用</a>、<a href="https://policies.google.com/technologies/ads?hl=ja">Google の広告に関するポリシー</a>をご覧ください。</p>
 <p>トラッキングの許可は、iOS の「設定」アプリの「プライバシーとセキュリティ」＞「トラッキング」からいつでも変えられます。答えをいただくまで、広告は読み込みません。</p>
 
@@ -85,17 +86,20 @@
 <p>お問い合わせのメールをいただいた場合、そのメールアドレスと内容は、返信と不具合の調査にだけ使います。</p>
 
 <h2>第三者への提供</h2>
-<p>開発者は利用者の情報を持たないため、第三者に提供することもありません。広告の配信で Google が直接取得する情報は、上の「広告について（補足）」のとおりです。</p>
+<p>開発者は利用者の情報を持たないため、第三者に提供することもありません。広告の配信で Google と仲介先の事業者が直接取得する情報は、上の「広告について（補足）」のとおりです。</p>
+
+<h2>広告の割合のファイル</h2>
+<p>本アプリは、起動したときなどに、全画面の広告を出す割合を記した小さなファイルを開発者のサイト（hokuhokusan.com）から読みます。読むだけで、遊んだ記録や端末の識別子は送りません。サイトの置き場（GitHub Pages）には、ほかのウェブページを開いたときと同じく、通信の記録が残ることがあります。</p>
 
 <h2>ポリシーの変更</h2>
 <p>本ポリシーは必要に応じて変更することがあります。変更後のポリシーは、このページに掲載します。</p>
 
-<p><small>最終更新日：2026年12月4日</small></p>
+<p><small>最終更新日：2026年12月25日</small></p>
 
 <div class="en">
 <p><strong>Summary in English</strong></p>
-<p>Dai-nanaji Hakkutsu Chosadan (The Seventh Excavation Team) keeps your play records on your iPhone. If you use iCloud, a backup copy is also saved to your own iCloud so you can continue after reinstalling or on another iPhone with the same Apple Account; the backup is stored on Apple's servers and the developer cannot see it. Deleting the app erases the records on the device, but the iCloud backup remains. "Erase Work Records" also deletes that device's backup. There is no account and no login, and the developer runs no server and no analytics. The app does not collect your name, contacts, location, address book, or photos. It asks for permission to add images to your photo library only when you save an in-game notice as an image; it never reads your photos.</p>
-<p>The app shows Google AdMob ads: banner ads, full-screen (interstitial) ads, and optional rewarded videos (for example, at the generator). Google and its partners may collect the advertising identifier (only if you allow tracking), your IP address and approximate region, device information, ad interactions, and diagnostic data. The app asks for tracking permission once, when you first launch it, before any ad is loaded. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+<p>Dai-nanaji Hakkutsu Chosadan (The Seventh Excavation Team) keeps your play records on your iPhone. If you use iCloud, a backup copy is also saved to your own iCloud so you can continue after reinstalling or on another iPhone with the same Apple Account; the backup is stored on Apple's servers and the developer cannot see it. Deleting the app erases the records on the device, but the iCloud backup remains. "Erase Work Records" also deletes that device's backup. There is no account and no login, and the developer runs no server and no analytics. The app reads a small file from the developer's website (hokuhokusan.com) that sets how often full-screen ads appear; it only reads it and sends no play records or device identifiers. The app does not collect your name, contacts, location, address book, or photos. It asks for permission to add images to your photo library only when you save an in-game notice as an image; it never reads your photos.</p>
+<p>The app shows Google AdMob ads: banner ads, full-screen (interstitial) ads, and optional rewarded videos (for example, at the generator). Through Google's mediation, Meta Audience Network and LY Corporation (FiveAd) also bid for ads. Google, these networks, and their partners may collect the advertising identifier (only if you allow tracking), your IP address and approximate region, device information, ad interactions, and diagnostic data. The app asks for tracking permission once, when you first launch it, before any ad is loaded. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
 <p>The one-time purchase "調査団の後援" (Supporter) removes ads and lets you run the generator without videos; on a supporter's device the app does not call the ad SDK. Purchases are processed by Apple, and the app receives only whether the purchase was made.</p>
 <p>Contact: <a href="mailto:support@hokuhokusan.com">support@hokuhokusan.com</a></p>
 </div>
