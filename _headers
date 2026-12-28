@@ -1,0 +1,5 @@
+/ota/gacha-only/:rv/manifest
+  Content-Type: multipart/mixed; boundary=gachaota
+  expo-protocol-version: 1
+  expo-sfv-version: 0
+  Cache-Control: private, max-age=0
