@@ -2,6 +2,28 @@
   "v": 1,
   "notices": [
     {
+      "id": "2026-12-field-spots",
+      "from": "2026-12-31T10:24:50+09:00",
+      "until": "2027-01-12T23:59:59+09:00",
+      "minVersion": "1.3.0",
+      "maxVersion": "1.5.0",
+      "title": {
+        "ja": "不具合のお詫び",
+        "en": "Sorry about the bug",
+        "zhHans": "关于故障的致歉",
+        "zhHant": "關於故障的致歉",
+        "ko": "오류에 대한 사과"
+      },
+      "body": {
+        "ja": "いつも遊びに来てくださって、ありがとうございます。いまの版に不具合があり、ご不便をおかけしています。お詫びに 1,000 コインをお渡しします。\n\n直した新しい版（1.5.1）は、いま Apple の審査を待っています。審査が終わりしだいお届けしますので、もう少しお待ちください。\n\n【直るところ】\n・棚の「フィールド」に、物を置けない場所がある\n・店員さんのフィギュアが小さく出る\n・「おく」を軽く押すと、「よこ」からやり直しになる",
+        "en": "Thank you for always stopping by. The current version has a few bugs, and we're sorry for the trouble. Please accept 1,000 coins.\n\nThe fixed version (1.5.1) is waiting for Apple's review. It will be out as soon as that's done.\n\nWhat it fixes:\n• Spots in the shelf's Fields where you can't place things\n• Staff figures appearing too small\n• A light tap on “Back” sending the play back to “Right”",
+        "zhHans": "感谢你一直来玩。目前的版本有一些问题，给你添麻烦了。作为补偿，送上 1,000 枚硬币。\n\n修复后的新版本（1.5.1）正在等待 Apple 审核。审核结束后会立刻送到，请再稍等一下。\n\n【会修复的问题】\n・展示架的“场景”中，有些位置放不了东西\n・店员的手办显得太小\n・轻点“向里”时，会从“向右”重新开始",
+        "zhHant": "感謝你一直來玩。目前的版本有一些問題，給你添麻煩了。作為補償，送上 1,000 枚硬幣。\n\n修復後的新版本（1.5.1）正在等待 Apple 審核。審核結束後會立刻送到，請再稍等一下。\n\n【會修復的問題】\n・展示架的「場景」中，有些位置放不了東西\n・店員的公仔顯得太小\n・輕點「向裡」時，會從「向右」重新開始",
+        "ko": "항상 놀러 와 주셔서 감사해요. 지금 버전에 오류가 있어 불편을 드리고 있어요. 죄송한 마음으로 1,000 코인을 드릴게요.\n\n오류를 고친 새 버전(1.5.1)이 지금 Apple 심사를 기다리고 있어요. 심사가 끝나는 대로 보내 드릴 테니 조금만 더 기다려 주세요.\n\n[고쳐지는 점]\n・선반의 ‘필드’에 물건을 놓을 수 없는 자리가 있음\n・점원 피규어가 작게 보임\n・‘안쪽’을 가볍게 누르면 ‘오른쪽’부터 다시 시작됨"
+      },
+      "coins": 1000
+    },
+    {
       "id": "gift-20261220-8279WS-a6a8",
       "to": [
         "8279WS"
