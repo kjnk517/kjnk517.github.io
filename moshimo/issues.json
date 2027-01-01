@@ -175,6 +175,126 @@
    "bytes": 9395657,
    "sha": "2958134a4c5ffdbf58b33c8b9e20484860095f3c6ea7bfd8c03748f609aba213",
    "min": 1
+  },
+  {
+   "id": "i45",
+   "url": "i45-3f5966e3.moshi",
+   "bytes": 9375139,
+   "sha": "3f5966e30cefde1bc9f95b313cc88e13a22e5ee7dbb98e7ffa775ad716746dee",
+   "min": 1,
+   "meta": {
+    "id": "i45",
+    "cast": "kyu-kousha",
+    "color": "#FFC42E",
+    "title": {
+     "ja": "旧校舎、|今夜は起きてます",
+     "tr": {
+      "en": "Old School Wing:|Up All Night",
+      "zh-Hant": "舊校舍，|今晚不睡了",
+      "ko": "구관,|오늘 밤은 안 자요"
+     }
+    },
+    "intro": {
+     "ja": "花子さんが、今夜は朝まで起きていると決めました。起きている花子さんは、負けず嫌いで、いたずら好き。花子さんのトイレの扉は、夜になると一枚だけで散歩に出ます。",
+     "tr": {
+      "en": "Tonight, Hanako has decided to stay up till morning. Awake, she hates losing and loves a good prank. Her toilet door goes out at night for walks, all by itself.",
+      "zh-Hant": "花子決定今晚要醒到天亮。醒著的花子不服輸，又愛惡作劇。而她的廁所門，一到晚上就會自己出門散步。",
+      "ko": "하나코가 오늘 밤은 아침까지 깨어 있기로 했어요. 깨어 있는 하나코는 지기 싫어하고 장난을 좋아해요. 하나코네 화장실 문은 밤마다 혼자 산책을 나간답니다."
+     }
+    }
+   },
+   "cover": "i45-cover-898f9176.webp",
+   "coverSha": "898f9176846df8680043f94353b85a523487f057ed7133347d918a8fb28e6a0d"
+  },
+  {
+   "id": "i46",
+   "url": "i46-36168aa9.moshi",
+   "bytes": 7578593,
+   "sha": "36168aa99d06471c776890719952ff6ab3d435c648248402360020ef99f14aab",
+   "min": 1,
+   "meta": {
+    "id": "i46",
+    "cast": "tonari-no-seki",
+    "color": "#FF6B81",
+    "title": {
+     "ja": "お隣さん、|今日は満開",
+     "tr": {
+      "en": "My Deskmate|in Full Bloom",
+      "zh-Hant": "隔壁的他，|今天盛開中",
+      "ko": "옆자리 선배,|오늘 활짝 피다"
+     }
+    },
+    "intro": {
+     "ja": "今日はなぜか、胸がときめくと、うしろに本物の花が咲く日です。曲がり角でも、だれかとよくぶつかります。隣の席の久住さんは、ひとことしか話さず、顔にも出しません。",
+     "tr": {
+      "en": "Today, for some reason, real flowers bloom behind anyone whose heart skips a beat, and people keep bumping into each other at corners. Kuzumi from the next desk speaks only a few words at a time, and his face gives nothing away.",
+      "zh-Hant": "今天不知道為什麼，只要心動，背後就會開出真正的花，在轉角也老是撞到人。隔壁座位的久住每次只說一句話，臉上也看不出心情。",
+      "ko": "오늘은 왠지 가슴이 설레면 등 뒤에 진짜 꽃이 피는 날이에요. 모퉁이에서도 자꾸 누군가와 부딪쳐요. 옆자리 쿠즈미 씨는 한마디밖에 안 하고, 얼굴에도 티가 안 나요."
+     }
+    }
+   },
+   "cover": "i46-cover-edd72346.webp",
+   "coverSha": "edd7234679569348a4ad68b8eede1d311cb8380b0b8542801d41f87ef31d6f06"
+  },
+  {
+   "id": "i47",
+   "url": "i47-deb5e737.moshi",
+   "bytes": 8974461,
+   "sha": "deb5e7376ebcca57de6e3285e5b5dea36b45012b0ee9a0a926365e35322fe79b",
+   "min": 1,
+   "meta": {
+    "id": "i47",
+    "cast": "hero-vs-maou",
+    "color": "#F0452A",
+    "title": {
+     "ja": "魔王、|締め出される",
+     "tr": {
+      "en": "The Demon King|Gets Locked Out",
+      "zh-Hant": "魔王|被鎖在門外",
+      "ko": "마왕, |문밖에 갇히다"
+     }
+    },
+    "intro": {
+     "ja": "魔王がお城の鍵をなくして、締め出されました。門番も合鍵を持っていません。スライムの体はすき通っているので、飲み込んだ物は全部見えます。お化け屋敷のお化けは本物で、火山の火口は、ぽかぽかしたのんきな所です。",
+     "tr": {
+      "en": "The Demon King lost his castle key and got locked out. Even the gatekeeper has no spare. The slime is see-through, so everything it swallows is on full display. The ghosts in the haunted house are real, and the volcano's crater is just a nice warm place to sit.",
+      "zh-Hant": "魔王弄丟了城堡的鑰匙，被鎖在門外，連守門的也沒有備用鑰匙。史萊姆的身體是透明的，吞下去的東西全都看得到。鬼屋裡的鬼是真的，火山口則是個暖呼呼的悠閒地方。",
+      "ko": "마왕이 성 열쇠를 잃어버려서 집에 못 들어가고 있어요. 문지기에게도 여벌 열쇠가 없어요. 슬라임은 몸이 투명해서 삼킨 게 전부 보여요. 귀신의 집 귀신들은 진짜고, 화산 분화구는 따끈따끈하고 느긋한 곳이에요."
+     }
+    }
+   },
+   "cover": "i47-cover-2d9f3d14.webp",
+   "coverSha": "2d9f3d140c7ee65f390ecc4395513444217bef93fc8fce63972a5a9d07070457"
+  },
+  {
+   "id": "i48",
+   "url": "i48-ce75d55b.moshi",
+   "bytes": 9212614,
+   "sha": "ce75d55b62d6c4b40d1a1a1a328316b99ca37964c8e4f1f933b2a63c10d2935b",
+   "min": 1,
+   "meta": {
+    "id": "i48",
+    "cast": "danchi",
+    "color": "#1FBFA5",
+    "title": {
+     "ja": "団地の忍者、|結婚式に潜入",
+     "tr": {
+      "en": "The Apartment Ninja|Crashes a Wedding",
+      "zh-Hant": "公寓忍者，|潛入婚禮",
+      "ko": "아파트 닌자,|결혼식에 잠입"
+     }
+    },
+    "intro": {
+     "ja": "団地の隣に、小さな結婚式場ができました。今日はだれの式なのか、忍者は知りません。空では人なつこいUFOが、みんなを順番に乗せて回っています。",
+     "tr": {
+      "en": "A little wedding hall has opened next to the apartments. The ninja has no idea who's getting married today. Up in the sky, a friendly UFO is giving everyone rides, one at a time.",
+      "zh-Hant": "公寓隔壁開了一間小小的婚禮會場。今天是誰的婚禮，忍者並不知道。天上有一台親切的幽浮，正輪流載大家去兜風。",
+      "ko": "아파트 옆에 작은 결혼식장이 생겼어요. 오늘이 누구 결혼식인지 닌자는 모릅니다. 하늘에서는 붙임성 좋은 UFO가 모두를 차례로 태워 주고 있어요."
+     }
+    }
+   },
+   "cover": "i48-cover-3277e046.webp",
+   "coverSha": "3277e046696750160d13f05f2b84c1ca924fc77767979590ad199c9b0cc9cc80"
   }
  ]
 }
