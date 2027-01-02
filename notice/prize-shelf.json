@@ -2,6 +2,26 @@
   "v": 1,
   "notices": [
     {
+      "id": "2027-01-otoshidama",
+      "from": "2027-01-02T10:19:19+09:00",
+      "until": "2027-01-07T23:59:59+09:00",
+      "title": {
+        "ja": "お店からのお年玉",
+        "en": "A New Year's gift",
+        "zhHans": "店里的新年礼物",
+        "zhHant": "店裡的新年禮物",
+        "ko": "가게에서 드리는 새해 선물"
+      },
+      "body": {
+        "ja": "あけましておめでとうございます。\n\n新しい年も遊びに来てくださって、ありがとうございます。お店からのお年玉に、1,000 コインをお渡しします。\n\n今年もよろしくお願いします。",
+        "en": "Happy New Year!\n\nThank you for coming by again this year. Here are 1,000 coins, a little New Year's gift from the shop.\n\nWe hope to see you often this year.",
+        "zhHans": "新年快乐！\n\n感谢你在新的一年也来玩。店里准备了一份新年礼物，送上 1,000 枚硬币。\n\n今年也请多多关照。",
+        "zhHant": "新年快樂！\n\n感謝你在新的一年也來玩。店裡準備了一份新年禮物，送上 1,000 枚硬幣。\n\n今年也請多多關照。",
+        "ko": "새해 복 많이 받으세요!\n\n새해에도 놀러 와 주셔서 감사해요. 가게에서 준비한 새해 선물로 1,000 코인을 드릴게요.\n\n올해도 잘 부탁드려요."
+      },
+      "coins": 1000
+    },
+    {
       "id": "2026-12-field-spots",
       "from": "2026-12-31T10:24:50+09:00",
       "until": "2027-01-12T23:59:59+09:00",
